@@ -105,7 +105,7 @@ Maruti Suzuki Alto 800,Maruti,2018,200000,7500,Petrol
 Honda Amaze 1.5 S i DTEC,Honda,2013,299000,45000,Diesel
 Maruti Suzuki Alto 800 Vxi,Maruti,2015,220000,38000,Petrol
 Chevrolet Beat,Chevrolet,2015,150000,30000,Petrol
-Toyota Corolla,Toyota,2009,275000,26000,Diesel
+Toyota Corolla,Toyota,2009,275000,26000,
 Honda City 1.5 V MT,Honda,2010,285000,35000,Petrol
 Ford EcoSport Trend 1.5L TDCi,Ford,2016,830000,24330,Diesel
 Hyundai i20 Asta 1.2,Hyundai,2009,210000,65480,Petrol
@@ -296,7 +296,7 @@ Chevrolet Beat Diesel,Chevrolet,2017,150000,62000,Diesel
 Honda City 1.5 S MT,Honda,2010,225000,70000,Petrol
 Hyundai Verna 1.4 VTVT,Hyundai,2014,375000,36000,Petrol
 Toyota Innova 2.5 E MS 7 STR BS IV,Toyota,2012,770000,0,Diesel
-Maruti Suzuki Maruti 800 Std – Befo,Maruti,1995,30000,55000,Petrol
+Maruti Suzuki Maruti 800 Std â Befo,Maruti,1995,30000,55000,Petrol
 Maruti Suzuki Swift,Maruti,2014,335000,55000,Diesel
 Hyundai Elite i20 Asta 1.4 CRDI,Hyundai,2015,450000,20000,Diesel
 Maruti Suzuki Swift Dzire VXi 1.2 BS IV,Maruti,2012,225000,40000,Petrol
@@ -631,7 +631,7 @@ Tata Tiago Revotorq XZ,Tata,2019,568500,0,Petrol
 Maruti Suzuki Zen LXi BS III,Maruti,2006,71000,32000,Petrol
 Mahindra KUV100 K8 D 6 STR,Mahindra,2018,560000,8000,Diesel
 Ford EcoSport Titanium 1.5 TDCi,Ford,2014,590000,34000,Diesel
-Hindustan Motors Ambassador Classic Mark 4 – Befo,Hindustan,1995,750000,37000,Petrol
+Hindustan Motors Ambassador Classic Mark 4 â Befo,Hindustan,1995,750000,37000,Petrol
 Ford Fusion 1.4 TDCi Diesel,Ford,2007,125000,85455,Diesel
 Hyundai Santro Xing XL AT eRLX Euro III,Hyundai,2007,135000,46000,Petrol
 Hyundai Santro,Hyundai,2002,60000,47000,Petrol
